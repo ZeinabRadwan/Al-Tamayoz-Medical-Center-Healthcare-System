@@ -7,8 +7,6 @@
 
 A healthcare management system built for Al Tamayoz, a medical rehabilitation center in Saudi Arabia. It covers the full path from booking to treatment: patients, clinics, appointments, specialist assessments, treatment plans, reports and billing, together with the center's public website.
 
-**Website:** [altamayozsh.com](https://altamayozsh.com/)
-
 ## The problem it solves
 
 Rehabilitation centers do not work like general clinics. A speech therapist, a physiotherapist and an occupational therapist each assess the same patient with a different form. This system gives every specialty its own digital assessment and keeps all of them in one patient file, linked to appointments, follow-up reports and invoices.
